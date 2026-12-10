@@ -24,7 +24,7 @@
 <select id=format><option value=keep selected>保持原格式</option><option value=image/jpeg>JPEG（体积最小，适合照片）</option><option value=image/webp>WebP（更小，现代浏览器通用）</option><option value=image/png>PNG（无损，适合截图）</option></select></div><div class=row2><div class=field><label for=maxW>最大宽度（px）</label>
 <input type=number id=maxW min=0 step=1 value=0 inputmode=numeric></div><div class=field><label for=maxH>最大高度（px）</label>
 <input type=number id=maxH min=0 step=1 value=0 inputmode=numeric></div></div><p class=hint style=margin-top:8px>填 0 表示不限。超出时等比缩小，不会放大原图。</p></div><div class=panel><h2>水印设置</h2><div class=field><label for=wmText>水印文字</label>
-<input type=text id=wmText value="© Kairos Lab" placeholder=留空则不加水印 autocomplete=off></div><div class=field><label for=wmPos>水印位置</label>
+<input type=text id=wmText value="© Lee Kairos" placeholder=留空则不加水印 autocomplete=off></div><div class=field><label for=wmPos>水印位置</label>
 <select id=wmPos><option value=br selected>右下</option><option value=bl>左下</option><option value=tr>右上</option><option value=tl>左上</option><option value=center>居中</option><option value=tile>平铺</option></select></div><div class=field><label for=wmOpacity>透明度 <span class=val id=wmOpacityVal>55%</span></label>
 <input type=range id=wmOpacity min=0.05 max=1 step=0.05 value=0.55></div><div class=field><label for=wmSize>字号 <span class=val id=wmSizeVal>4.0%</span></label>
 <input type=range id=wmSize min=1.5 max=10 step=0.5 value=4><p class=hint>字号按图片短边的百分比计算，大图小图看起来一样大。</p></div><div class=field><label>颜色</label><div class=seg role=radiogroup aria-label=水印颜色><label><input type=radio name=wmColor value=#ffffff checked>白色</label>
