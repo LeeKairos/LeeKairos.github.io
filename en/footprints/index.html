@@ -169,9 +169,33 @@
     .hero-kicker i{animation:none}
     .city{transition:none}
   }
+
+  /* ---------- SITE TOP BAR ---------- */
+  .site-bar{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;gap:18px;
+    padding:10px 20px;background:rgba(10,16,14,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,255,255,.12)}
+  .site-bar .brand{color:#fff;font-weight:800;font-size:17px;text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+  .site-bar .brand span{color:var(--accent)}
+  .site-bar nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .site-bar nav::-webkit-scrollbar{display:none}
+  .site-bar nav a{color:rgba(255,255,255,.82);text-decoration:none;font-size:14.5px;padding:7px 13px;border-radius:999px;white-space:nowrap}
+  .site-bar nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+  .site-bar nav a.on{background:var(--accent);color:var(--accent-ink);font-weight:700}
+  @media(max-width:640px){.site-bar{padding:8px 12px;gap:8px}.site-bar .brand{font-size:15px}.site-bar nav a{font-size:13.5px;padding:6px 10px}}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.2.5/600.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.2.5/700.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.2.5/900.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5.2.5/400.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5.2.5/500.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5.2.5/700.css"></head>
 <body>
+<div class="site-bar">
+<a class="brand" href="/en/">Καιρός <span>Lab</span></a>
+<nav>
+<a href="/en/timeline/">Timeline</a>
+<a href="/en/daily-digest/">Daily Digest</a>
+<a href="/en/oss-atlas/">OSS Atlas</a>
+<a href="/en/tools/">Tools</a>
+<a class="on" href="/en/footprints/">Footprints</a>
+<a href="/footprints/">中文</a>
+</nav>
+</div>
 
 <!-- HERO -->
 <header class="hero">
